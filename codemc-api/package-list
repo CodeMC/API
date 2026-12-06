@@ -104,6 +104,25 @@ $dokka.location:io.codemc.api.nexus/NexusConfig/authorization/#/PointingToDeclar
 $dokka.location:io.codemc.api.nexus/NexusConfig/password/#/PointingToDeclaration/codemc-api/io.codemc.api.nexus/-nexus-config/password.html
 $dokka.location:io.codemc.api.nexus/NexusConfig/url/#/PointingToDeclaration/codemc-api/io.codemc.api.nexus/-nexus-config/url.html
 $dokka.location:io.codemc.api.nexus/NexusConfig/username/#/PointingToDeclaration/codemc-api/io.codemc.api.nexus/-nexus-config/username.html
+$dokka.location:io.codemc.api.reposilite////PointingToDeclaration/codemc-api/io.codemc.api.reposilite/index.html
+$dokka.location:io.codemc.api.reposilite//changeReposilitePassword/#kotlin.String#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/change-reposilite-password.html
+$dokka.location:io.codemc.api.reposilite//createReposilite/#kotlin.String#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/create-reposilite.html
+$dokka.location:io.codemc.api.reposilite//deleteReposilite/#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/delete-reposilite.html
+$dokka.location:io.codemc.api.reposilite//exists/#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/exists.html
+$dokka.location:io.codemc.api.reposilite//getReposiliteRepository/#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/get-reposilite-repository.html
+$dokka.location:io.codemc.api.reposilite//getReposiliteToken/#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/get-reposilite-token.html
+$dokka.location:io.codemc.api.reposilite//getRepositories/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/get-repositories.html
+$dokka.location:io.codemc.api.reposilite//ping/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/ping.html
+$dokka.location:io.codemc.api.reposilite//reposilite/#kotlin.String#kotlin.Function1[java.net.http.HttpRequest.Builder,kotlin.Unit]/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/reposilite.html
+$dokka.location:io.codemc.api.reposilite//reposiliteConfig/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/reposilite-config.html
+$dokka.location:io.codemc.api.reposilite//routes/#kotlinx.serialization.json.JsonObject/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/routes.html
+$dokka.location:io.codemc.api.reposilite//validateToken/#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/validate-token.html
+$dokka.location:io.codemc.api.reposilite/ReposiliteConfig///PointingToDeclaration/codemc-api/io.codemc.api.reposilite/-reposilite-config/index.html
+$dokka.location:io.codemc.api.reposilite/ReposiliteConfig/ReposiliteConfig/#kotlin.String#kotlin.String#kotlin.String/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/-reposilite-config/-reposilite-config.html
+$dokka.location:io.codemc.api.reposilite/ReposiliteConfig/authorization/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/-reposilite-config/authorization.html
+$dokka.location:io.codemc.api.reposilite/ReposiliteConfig/secret/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/-reposilite-config/secret.html
+$dokka.location:io.codemc.api.reposilite/ReposiliteConfig/token/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/-reposilite-config/token.html
+$dokka.location:io.codemc.api.reposilite/ReposiliteConfig/url/#/PointingToDeclaration/codemc-api/io.codemc.api.reposilite/-reposilite-config/url.html
 $dokka.location:io.codemc.api////PointingToDeclaration/codemc-api/io.codemc.api/index.html
 $dokka.location:io.codemc.api//CREDENTIALS/#/PointingToDeclaration/codemc-api/io.codemc.api/-c-r-e-d-e-n-t-i-a-l-s.html
 $dokka.location:io.codemc.api//CREDENTIALS_DOMAIN/#/PointingToDeclaration/codemc-api/io.codemc.api/-c-r-e-d-e-n-t-i-a-l-s_-d-o-m-a-i-n.html
@@ -115,6 +134,7 @@ $dokka.location:io.codemc.api//USER_CONFIG/#/PointingToDeclaration/codemc-api/i
 $dokka.location:io.codemc.api//createPassword/#kotlin.Int/PointingToDeclaration/codemc-api/io.codemc.api/create-password.html
 $dokka.location:io.codemc.api//filesExists/#kotlin.String#kotlin.collections.Iterable[kotlin.String]/PointingToDeclaration/codemc-api/io.codemc.api/files-exists.html
 $dokka.location:io.codemc.api//initialize/#io.codemc.api.jenkins.JenkinsConfig#io.codemc.api.nexus.NexusConfig#io.codemc.api.database.DBConfig/PointingToDeclaration/codemc-api/io.codemc.api/initialize.html
+$dokka.location:io.codemc.api//initialize/#io.codemc.api.jenkins.JenkinsConfig#io.codemc.api.reposilite.ReposiliteConfig#io.codemc.api.database.DBConfig/PointingToDeclaration/codemc-api/io.codemc.api/initialize.html
 $dokka.location:io.codemc.api//isSuccess/kotlin.Int#/PointingToDeclaration/codemc-api/io.codemc.api/is-success.html
 $dokka.location:io.codemc.api//loadResources/#/PointingToDeclaration/codemc-api/io.codemc.api/load-resources.html
 $dokka.location:io.codemc.api//req/#kotlin.String#kotlin.Function1[java.net.http.HttpRequest.Builder,kotlin.Unit]/PointingToDeclaration/codemc-api/io.codemc.api/req.html
@@ -122,3 +142,4 @@ io.codemc.api
 io.codemc.api.database
 io.codemc.api.jenkins
 io.codemc.api.nexus
+io.codemc.api.reposilite
