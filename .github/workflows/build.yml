@@ -61,13 +61,16 @@ jobs:
       - name: Stop Servers
         if: success() || failure()
         run: |
-          rm -rf /tmp/admin.password
+          rm -rf /tmp/admin.password /tmp/reposilite.secret
 
           docker stop jenkins-rest
           docker rm jenkins-rest
 
           docker stop nexus-rest
           docker rm nexus-rest
+
+          docker stop reposilite-rest
+          docker rm reposilite-rest
           
           docker stop mariadb
           docker rm mariadb

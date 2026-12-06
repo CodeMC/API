@@ -1,6 +1,6 @@
 # CodeMC API
 
-This is the official API for CodeMC Jenkins and Nexus services. It is used by the
+This is the official API for CodeMC Jenkins and Maven repository (Reposilite, formerly Nexus) services. It is used by the
 Discord Bot to do various tasks as a part of our service to our users.
 
 ## Installation
@@ -105,6 +105,11 @@ docker run -d -p 8080:8080 --name jenkins-rest codemc/jenkins
 # Nexus
 docker build -t codemc/nexus src/test/docker/nexus
 docker run -d -p 8081:8081 --name nexus-rest codemc/nexus
+
+# Reposilite, with the CodeMC plugin and a manager token "admin"
+openssl rand -hex 32 > /tmp/reposilite.secret
+docker build -t codemc/reposilite --build-arg PLUGIN_URL=<CodeMC plugin jar URL> src/test/docker/reposilite
+docker run -d -p 8082:8080 --name reposilite-rest -e REPOSILITE_OPTS="--token admin:$(cat /tmp/reposilite.secret)" codemc/reposilite
 ```
 
 Before running, copy over the `admin.password` file into the `/tmp/` folder so that the API can log in to the newly created Nexus instance.
